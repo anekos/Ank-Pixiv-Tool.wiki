@@ -14,10 +14,10 @@
 
 |設定例|マンガ保存時のサブディレクトリ|備考|
 |---|---|---|
-|?memoized-name? - ?title?|あり|旧デフォルト値|
-|?memoized-name? - ?title?/#page-number#|あり||
-|?memoized-name? - ?title? #page-number#|無し||
-|?memoized-name?/#page-number#/?title?|NG|ラストノード以外での「#page-number#」指定は不可|
+|?A?-?B?|あり|旧形式|
+|?A?-?B?/#page-number#|あり|新形式デフォルト|
+|?A?-?B? #page-number#|無し||
+|?A?/#page-number#/?B?|NG|ページ番号指定はラストノードのみ可|
 
 * イラストの場合は「#page-number#」は無視される（#page-number#の前に空白文字がある場合はそれも無視される）
 
