@@ -1,10 +1,10 @@
 #保存履歴のバックアップ
 
-プロファイルフォルダ直下のankpixiv.sqlite
+プロファイルフォルダ直下の**ankpixiv.sqlite**
 
 #Ank Pixiv Tool設定のバックアップ
 
-???
+プロファイルフォルダ直下の**prefs.js**の**extensions.ankpixiv**で始まるエントリ
 
 #アドオン入れすぎてどれが不具合の原因かわからない
 
